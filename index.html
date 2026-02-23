@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meu Portfólio</title>
+
+<style>
+
+/* ===== FUNDO ANIMADO ===== */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+
+    background: linear-gradient(-45deg, #1e3c72, #2a5298, #6a11cb, #2575fc);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}       
+
+/* ===== LAYOUT ===== */
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* FOTO */
+.profile {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    margin-top: 20px;
+}
+
+/* SEÇÕES */
+section {
+    background: rgba(0,0,0,0.35);
+    margin: 30px auto;
+    padding: 25px;
+    width: 80%;
+    border-radius: 12px;
+}
+
+/* TABELA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #ffffff33;
+}
+
+tr:nth-child(even) {
+    background: #ffffff22;
+}
+
+/* VIDEO */
+iframe {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* RODAPÉ */
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Portfólio de Carlos Arthur</h1>
+
+    <!-- FOTO -->
+    <img src="foto.jpg.jpeg" alt="Foto de Carlos Arthur" class="profile">
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#tabela">Habilidades</a>
+        <a href="#video">Vídeo</a>
+    </nav>
+</header>
+
+<main>
+
+<section id="sobre">
+<h2>Sobre mim</h2>
+<p>
+Meu nome é Carlos Arthur e atualmente tenho 20 anos.
+Sou estudante de Engenharia de Software no Centro Universitário Santo Agostinho - UNIFSA,
+e estou no 5° período. Estou aprendendo a desenvolver sites, games no Game Maker, aplicações web,
+explorando designs e programação front-end.
+</p>
+</section>
+
+<section id="tabela">
+<h2>Minhas habilidades</h2>
+
+<table>
+<tr>
+<th>Tecnologia</th>
+<th>Nível</th>
+</tr>
+
+<tr>
+<td>Figma</td>
+<td>Intermediário</td>
+</tr>
+
+<tr>
+<td>Lovable</td>
+<td>Avançado</td>
+</tr>
+
+<tr>
+<td>UI/UX</td>
+<td>Intermediário</td>
+</tr>
+
+<tr>
+<td>Front-end</td>
+<td>Intermediário</td>
+</tr>
+
+<tr>
+<td>Game Maker</td>
+<td>Intermediário</td>
+</tr>
+
+</table>
+</section>
+
+<section id="video">
+<h2>Vídeo de aprendizado</h2>
+
+<iframe width="560" height="315"
+src="https://www.youtube.com/embed/jgQjeqGRdgA"
+frameborder="0"
+allowfullscreen>
+</iframe>
+
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 — Carlos Arthur</p>
+</footer>
+
+</body>
+</html>
